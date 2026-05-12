@@ -1,0 +1,448 @@
+/* ===== DUBLI WIDGET STYLES ===== */
+
+.dubli-widget-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: #2c7be5;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.2s ease;
+  text-decoration: none;
+}
+
+.dubli-widget-btn:hover {
+  background: #1a68d1;
+}
+
+.dubli-widget-btn:disabled {
+  background: #aab;
+  cursor: not-allowed;
+}
+
+.dubli-widget-btn.danger {
+  background: #e25c5c;
+}
+
+.dubli-widget-btn.danger:hover {
+  background: #cc3a3a;
+}
+
+.dubli-widget-btn.secondary {
+  background: #f0f4fa;
+  color: #333;
+  border: 1px solid #d0d7e2;
+}
+
+.dubli-widget-btn.secondary:hover {
+  background: #e2e8f5;
+}
+
+/* Modal Overlay */
+.dubli-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: dubli-fade-in 0.2s ease;
+}
+
+@keyframes dubli-fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Modal Box */
+.dubli-modal {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.2);
+  width: 860px;
+  max-width: 95vw;
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  animation: dubli-slide-up 0.2s ease;
+}
+
+@keyframes dubli-slide-up {
+  from { transform: translateY(20px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+.dubli-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 24px;
+  border-bottom: 1px solid #e5eaf2;
+}
+
+.dubli-modal-header h2 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #1a2233;
+  margin: 0;
+}
+
+.dubli-modal-close {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  color: #888;
+  font-size: 20px;
+  transition: background 0.15s;
+}
+
+.dubli-modal-close:hover {
+  background: #f0f4fa;
+  color: #333;
+}
+
+/* Tabs */
+.dubli-tabs {
+  display: flex;
+  border-bottom: 1px solid #e5eaf2;
+  padding: 0 24px;
+  gap: 0;
+}
+
+.dubli-tab {
+  padding: 12px 20px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #666;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: all 0.15s;
+  margin-bottom: -1px;
+  user-select: none;
+}
+
+.dubli-tab:hover {
+  color: #2c7be5;
+}
+
+.dubli-tab.active {
+  color: #2c7be5;
+  border-bottom-color: #2c7be5;
+}
+
+.dubli-tab-count {
+  display: inline-block;
+  background: #e8f0fd;
+  color: #2c7be5;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 1px 7px;
+  border-radius: 10px;
+  margin-left: 6px;
+}
+
+.dubli-tab.active .dubli-tab-count {
+  background: #2c7be5;
+  color: #fff;
+}
+
+/* Tab Panel */
+.dubli-tab-panel {
+  display: none;
+  flex: 1;
+  overflow: hidden;
+  flex-direction: column;
+}
+
+.dubli-tab-panel.active {
+  display: flex;
+}
+
+/* Action bar */
+.dubli-action-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  border-bottom: 1px solid #f0f4fa;
+  background: #fafbfd;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.dubli-stats {
+  font-size: 13px;
+  color: #555;
+}
+
+.dubli-stats strong {
+  color: #2c7be5;
+}
+
+/* Content area */
+.dubli-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 24px;
+}
+
+/* State screens */
+.dubli-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 20px;
+  color: #888;
+  text-align: center;
+  gap: 12px;
+}
+
+.dubli-state-icon {
+  font-size: 40px;
+  margin-bottom: 4px;
+}
+
+.dubli-state p {
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Spinner */
+.dubli-spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid #e5eaf2;
+  border-top-color: #2c7be5;
+  border-radius: 50%;
+  animation: dubli-spin 0.7s linear infinite;
+  margin: 0 auto 12px;
+}
+
+@keyframes dubli-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Duplicate Groups */
+.dubli-group {
+  background: #fff;
+  border: 1px solid #e5eaf2;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.dubli-group-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: #f5f8fe;
+  border-bottom: 1px solid #e5eaf2;
+  cursor: pointer;
+  user-select: none;
+}
+
+.dubli-group-header:hover {
+  background: #eaf0fd;
+}
+
+.dubli-group-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a2233;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dubli-group-badge {
+  background: #ff6b6b;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 10px;
+}
+
+.dubli-group-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dubli-group-toggle {
+  color: #888;
+  font-size: 12px;
+  transition: transform 0.2s;
+}
+
+.dubli-group.collapsed .dubli-group-toggle {
+  transform: rotate(-90deg);
+}
+
+/* Records Table */
+.dubli-records {
+  display: none;
+}
+
+.dubli-group:not(.collapsed) .dubli-records {
+  display: block;
+}
+
+.dubli-record {
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  border-bottom: 1px solid #f0f4fa;
+  gap: 12px;
+  transition: background 0.1s;
+}
+
+.dubli-record:last-child {
+  border-bottom: none;
+}
+
+.dubli-record:hover {
+  background: #fafbfd;
+}
+
+.dubli-record-radio {
+  cursor: pointer;
+  accent-color: #2c7be5;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.dubli-record-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.dubli-record-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: #1a2233;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dubli-record-name a {
+  color: #2c7be5;
+  text-decoration: none;
+}
+
+.dubli-record-name a:hover {
+  text-decoration: underline;
+}
+
+.dubli-record-meta {
+  font-size: 12px;
+  color: #888;
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dubli-record-tag {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 3px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.dubli-record-tag.main {
+  background: #e3f5e9;
+  color: #27a74a;
+}
+
+.dubli-record-tag.dup {
+  background: #fde8e8;
+  color: #e04444;
+}
+
+/* Progress bar */
+.dubli-progress {
+  height: 4px;
+  background: #e5eaf2;
+  border-radius: 2px;
+  margin: 8px 0;
+  overflow: hidden;
+}
+
+.dubli-progress-bar {
+  height: 100%;
+  background: #2c7be5;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+/* Toast Notification */
+.dubli-toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: #1a2233;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 13px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+  z-index: 999999;
+  animation: dubli-toast-in 0.3s ease;
+  max-width: 320px;
+}
+
+.dubli-toast.success {
+  background: #27a74a;
+}
+
+.dubli-toast.error {
+  background: #e04444;
+}
+
+@keyframes dubli-toast-in {
+  from { transform: translateY(20px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+/* Merge reason badge - highlight why it's a dupe */
+.dubli-reason {
+  display: inline-block;
+  background: #fff3cd;
+  color: #856404;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 1px 6px;
+  border-radius: 3px;
+  margin-left: 6px;
+}
+
+/* Modal footer */
+.dubli-modal-footer {
+  padding: 14px 24px;
+  border-top: 1px solid #e5eaf2;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}

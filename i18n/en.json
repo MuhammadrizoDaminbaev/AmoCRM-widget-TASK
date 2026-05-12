@@ -1,0 +1,42 @@
+{
+  "widget": {
+    "name": "Contact and Lead Duplicates",
+    "description": "Find and merge duplicate contacts and leads"
+  },
+  "settings": {},
+  "dubles": {
+    "title_contacts": "Contact Duplicates",
+    "title_leads": "Lead Duplicates",
+    "scan_contacts": "Scan Contacts",
+    "scan_leads": "Scan Leads",
+    "scanning": "Scanning...",
+    "no_dubles": "No duplicates found",
+    "found": "Duplicate groups found",
+    "merge": "Merge",
+    "merging": "Merging...",
+    "merge_all": "Merge All",
+    "merged_success": "Successfully merged",
+    "error": "Error",
+    "loading": "Loading...",
+    "contact_name": "Name",
+    "contact_phone": "Phone",
+    "contact_email": "Email",
+    "lead_name": "Lead Name",
+    "lead_contact": "Contact",
+    "lead_budget": "Budget",
+    "group": "Group",
+    "main_record": "Main Record",
+    "duplicate": "Duplicate",
+    "tab_contacts": "Contacts",
+    "tab_leads": "Leads",
+    "select_main": "Select main record",
+    "confirm_merge": "Confirm merge",
+    "cancel": "Cancel",
+    "confirm": "Merge",
+    "merge_note": "Data from duplicates will be added to the main record",
+    "total_found": "Total found",
+    "duplicates_count": "duplicates in",
+    "groups": "groups",
+    "open_card": "Open card"
+  }
+}

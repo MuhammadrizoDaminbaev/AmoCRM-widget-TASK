@@ -1,0 +1,13 @@
+{
+  "widget": {
+    "name": "widget_name",
+    "description": "widget_description",
+    "version": "1.0.0",
+    "vendor": "upsoft",
+    "locale": ["ru", "en"],
+    "settings": {},
+    "placement": ["settings", "lcard", "ccard"],
+    "init_once": false,
+    "dynamic_script_loading": false
+  }
+}

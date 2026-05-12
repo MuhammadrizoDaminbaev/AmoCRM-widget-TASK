@@ -1,0 +1,42 @@
+{
+  "widget": {
+    "name": "Дубли контактов и сделок",
+    "description": "Поиск и объединение дублирующихся контактов и сделок"
+  },
+  "settings": {},
+  "dubles": {
+    "title_contacts": "Дубли контактов",
+    "title_leads": "Дубли сделок",
+    "scan_contacts": "Сканировать контакты",
+    "scan_leads": "Сканировать сделки",
+    "scanning": "Сканирование...",
+    "no_dubles": "Дубликаты не найдены",
+    "found": "Найдено групп дублей",
+    "merge": "Объединить",
+    "merging": "Объединение...",
+    "merge_all": "Объединить все",
+    "merged_success": "Успешно объединено",
+    "error": "Ошибка",
+    "loading": "Загрузка...",
+    "contact_name": "Имя",
+    "contact_phone": "Телефон",
+    "contact_email": "Email",
+    "lead_name": "Название сделки",
+    "lead_contact": "Контакт",
+    "lead_budget": "Бюджет",
+    "group": "Группа",
+    "main_record": "Основная запись",
+    "duplicate": "Дубликат",
+    "tab_contacts": "Контакты",
+    "tab_leads": "Сделки",
+    "select_main": "Выберите основную запись",
+    "confirm_merge": "Подтвердите объединение",
+    "cancel": "Отмена",
+    "confirm": "Объединить",
+    "merge_note": "Данные из дублей будут добавлены к основной записи",
+    "total_found": "Всего найдено",
+    "duplicates_count": "дублей в",
+    "groups": "группах",
+    "open_card": "Открыть карточку"
+  }
+}
